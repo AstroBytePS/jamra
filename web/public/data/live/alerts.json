@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T10:41:26+00:00",
+ "generated_utc": "2026-11-30T13:44:18+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -9,10 +9,10 @@
    "month": "2026-11",
    "from_day": 1,
    "through_day": 30,
-   "hotspots_month_to_date": 77.8,
+   "hotspots_month_to_date": 79.8,
    "usual": 17,
    "percentile": 100.0,
-   "text": "Jordan: EXTREME. 2026-11 days 1-30: 78 hotspots vs usual 17 (higher than 100% of past years)."
+   "text": "Jordan: EXTREME. 2026-11 days 1-30: 80 hotspots vs usual 17 (higher than 100% of past years)."
   },
   {
    "area": "palestine",
@@ -21,10 +21,10 @@
    "month": "2026-11",
    "from_day": 1,
    "through_day": 30,
-   "hotspots_month_to_date": 73.0,
+   "hotspots_month_to_date": 73.9,
    "usual": 12.6,
    "percentile": 100.0,
-   "text": "Palestine: EXTREME. 2026-11 days 1-30: 73 hotspots vs usual 13 (higher than 100% of past years)."
+   "text": "Palestine: EXTREME. 2026-11 days 1-30: 74 hotspots vs usual 13 (higher than 100% of past years)."
   },
   {
    "area": "attica",
