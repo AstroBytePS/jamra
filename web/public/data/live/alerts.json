@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T04:39:50+00:00",
+ "generated_utc": "2026-11-30T07:58:54+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -57,10 +57,10 @@
    "month": "2026-11",
    "from_day": 1,
    "through_day": 30,
-   "hotspots_month_to_date": 254.0,
+   "hotspots_month_to_date": 255.9,
    "usual": 71,
    "percentile": 82.6,
-   "text": "Portugal: ELEVATED. 2026-11 days 1-30: 254 hotspots vs usual 71 (higher than 83% of past years)."
+   "text": "Portugal: ELEVATED. 2026-11 days 1-30: 256 hotspots vs usual 71 (higher than 83% of past years)."
   },
   {
    "area": "cyprus",
