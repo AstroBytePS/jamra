@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T14:28:22+00:00",
+ "generated_utc": "2026-12-01T17:08:07+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -13,6 +13,18 @@
    "usual": 0,
    "percentile": 95.7,
    "text": "Palestine: HIGH. 2026-12 days 1-1: 5 hotspots vs usual 0 (higher than 96% of past years)."
+  },
+  {
+   "area": "spain",
+   "label": "Spain",
+   "level": "elevated",
+   "month": "2026-12",
+   "from_day": 1,
+   "through_day": 1,
+   "hotspots_month_to_date": 12.6,
+   "usual": 4,
+   "percentile": 82.6,
+   "text": "Spain: ELEVATED. 2026-12 days 1-1: 13 hotspots vs usual 4 (higher than 83% of past years)."
   }
  ],
  "disclaimer": "Not an emergency service. Satellite data have hours of delay."
