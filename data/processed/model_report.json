@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-11-13T21:52:21+00:00",
- "data_through": "2026-10-31",
+ "generated_utc": "2026-12-02T06:04:29+00:00",
+ "data_through": "2026-11-30",
  "sensors": {
   "A": "MODIS Aqua",
   "T": "MODIS Terra",
@@ -339,27 +339,6 @@
     "Palestine": 9.357
    },
    "used_for_calibration": true
-  },
-  {
-   "year": 2026,
-   "months": 10,
-   "MODIS_Aqua": 7754,
-   "VIIRS_SNPP": 50825,
-   "MODIS_Terra": 7517,
-   "ratio_N_over_A": 6.555,
-   "ratio_T_over_A": 0.969,
-   "ratio_J_over_N": 1.026,
-   "per_country_N_over_A": {
-    "Portugal": 5.091,
-    "Spain": 6.347,
-    "Greece": 5.646,
-    "Turkey": 7.074,
-    "Cyprus": 9.308,
-    "Lebanon": 9.812,
-    "Jordan": 20.074,
-    "Palestine": 7.536
-   },
-   "used_for_calibration": false
   }
  ],
  "outages": [],
@@ -393,7 +372,7 @@
     "mae": 652.9020001307994,
     "mdape": 0.21216095858402834,
     "bias": 0.0009087995615829925,
-    "r_log": 0.9768786589879976,
+    "r_log": 0.9768786589879977,
     "n": 104
    }
   },
@@ -425,21 +404,21 @@
     "mae": 550.7824524690997,
     "mdape": 0.12490986168478317,
     "bias": 0.002736105424189013,
-    "r_log": 0.9787499529203908,
+    "r_log": 0.9787499529203906,
     "n": 104
    }
   },
   "M4": {
    "monthly": {
     "mae": 117.31190751169676,
-    "mdape": 0.2749022088289432,
+    "mdape": 0.27490220882894323,
     "bias": -0.0273026991274378,
     "r_log": 0.9501740454203729,
     "n": 1240
    },
    "annual": {
-    "mae": 634.3847829301502,
-    "mdape": 0.11870215472029641,
+    "mae": 634.3847829301505,
+    "mdape": 0.11870215472029631,
     "bias": -0.0273026991274378,
     "r_log": 0.9937211592684797,
     "n": 104
@@ -457,7 +436,7 @@
     "mae": 622.7768548331543,
     "mdape": 0.10224934838445282,
     "bias": -0.019791006878276902,
-    "r_log": 0.9922496857111616,
+    "r_log": 0.9922496857111618,
     "n": 104
    }
   }
@@ -5134,69 +5113,69 @@
  },
  "noaa20_to_snpp": {
   "choice": "M1",
-  "why": "M1 (One global ratio) is the simplest model whose cross-validated MAE (39.2) is within 5% of the best (M1: 39.2).",
-  "global": 0.973,
+  "why": "M1 (One global ratio) is the simplest model whose cross-validated MAE (40.1) is within 5% of the best (M1: 40.1).",
+  "global": 0.972,
   "by_country": {
-   "Portugal": 0.973,
-   "Spain": 0.973,
-   "Greece": 0.973,
-   "Turkey": 0.973,
-   "Cyprus": 0.973,
-   "Lebanon": 0.973,
-   "Jordan": 0.973,
-   "Palestine": 0.973
+   "Portugal": 0.972,
+   "Spain": 0.972,
+   "Greece": 0.972,
+   "Turkey": 0.972,
+   "Cyprus": 0.972,
+   "Lebanon": 0.972,
+   "Jordan": 0.972,
+   "Palestine": 0.972
   },
   "cv": {
    "M0": {
     "monthly": {
-     "mae": 39.91789215686274,
-     "mdape": 0.12507046223224352,
-     "bias": 0.028149754931850558,
-     "r_log": 0.983489599210068,
-     "n": 816
+     "mae": 40.0,
+     "mdape": 0.13135113939704707,
+     "bias": 0.02847168672178087,
+     "r_log": 0.982530083066353,
+     "n": 736
     },
     "annual": {
-     "mae": 220.95833333333334,
-     "mdape": 0.05673707487903535,
-     "bias": 0.028149754931850558,
-     "r_log": 0.9978039279471863,
-     "n": 72
+     "mae": 222.8125,
+     "mdape": 0.057698022646166205,
+     "bias": 0.02847168672178087,
+     "r_log": 0.9979934096426474,
+     "n": 64
     }
    },
    "M1": {
     "monthly": {
-     "mae": 39.20310509527419,
-     "mdape": 0.12433415540942866,
-     "bias": 9.574926147500459e-05,
-     "r_log": 0.9835059573764523,
-     "n": 816
+     "mae": 40.1219794768571,
+     "mdape": 0.1276746741298092,
+     "bias": 0.00013552543031917106,
+     "r_log": 0.9825409921191319,
+     "n": 736
     },
     "annual": {
-     "mae": 215.7643598589586,
-     "mdape": 0.052662477304890695,
-     "bias": 9.574926147500459e-05,
-     "r_log": 0.9977692272161985,
-     "n": 72
+     "mae": 233.30560104361922,
+     "mdape": 0.055246333953714935,
+     "bias": 0.00013552543031917106,
+     "r_log": 0.9979468958424748,
+     "n": 64
     }
    },
    "M2": {
     "monthly": {
-     "mae": 39.56207969218553,
-     "mdape": 0.1323623643313006,
-     "bias": -9.086487524591366e-05,
-     "r_log": 0.983655387383251,
-     "n": 816
+     "mae": 40.73305832630395,
+     "mdape": 0.1347463443307903,
+     "bias": -0.0002723072591000792,
+     "r_log": 0.9826049423731734,
+     "n": 736
     },
     "annual": {
-     "mae": 227.3297440409868,
-     "mdape": 0.06415444194424397,
-     "bias": -9.086487524591366e-05,
-     "r_log": 0.9975610427207124,
-     "n": 72
+     "mae": 251.09035606012117,
+     "mdape": 0.061458289595281566,
+     "bias": -0.0002723072591000792,
+     "r_log": 0.9976996814552515,
+     "n": 64
     }
    }
   },
-  "months_used": 816
+  "months_used": 736
  },
  "frp_test": {
   "hypothesis": "Summed FRP is more stable between sensors than counts.",
@@ -6371,9 +6350,9 @@
    "country": "Portugal",
    "sensor": "A",
    "year": 2026,
-   "kept": 914,
+   "kept": 959,
    "type_2": 9,
-   "low_confidence": 43,
+   "low_confidence": 46,
    "persistent_cell": 17
   },
   {
@@ -6584,9 +6563,9 @@
    "country": "Portugal",
    "sensor": "T",
    "year": 2026,
-   "kept": 870,
-   "low_confidence": 37,
-   "persistent_cell": 18,
+   "kept": 903,
+   "low_confidence": 38,
+   "persistent_cell": 19,
    "type_2": 2
   },
   {
@@ -6731,16 +6710,6 @@
   },
   {
    "country": "Portugal",
-   "sensor": "N",
-   "year": 2026,
-   "kept": 4697,
-   "type_2": 204,
-   "type_3": 25,
-   "low_confidence": 265,
-   "persistent_cell": 130
-  },
-  {
-   "country": "Portugal",
    "sensor": "J",
    "year": 2018,
    "type_2": 304,
@@ -6817,16 +6786,6 @@
    "persistent_cell": 71,
    "low_confidence": 792,
    "type_3": 2
-  },
-  {
-   "country": "Portugal",
-   "sensor": "J",
-   "year": 2026,
-   "kept": 4537,
-   "type_2": 224,
-   "persistent_cell": 133,
-   "type_3": 23,
-   "low_confidence": 250
   },
   {
    "country": "Spain",
@@ -7062,9 +7021,9 @@
    "sensor": "A",
    "year": 2026,
    "type_2": 97,
-   "kept": 2938,
-   "low_confidence": 138,
-   "persistent_cell": 40
+   "kept": 2993,
+   "low_confidence": 142,
+   "persistent_cell": 51
   },
   {
    "country": "Spain",
@@ -7305,10 +7264,10 @@
    "country": "Spain",
    "sensor": "T",
    "year": 2026,
-   "kept": 2900,
+   "kept": 2962,
    "type_2": 118,
-   "low_confidence": 145,
-   "persistent_cell": 56
+   "low_confidence": 153,
+   "persistent_cell": 60
   },
   {
    "country": "Spain",
@@ -7455,16 +7414,6 @@
   },
   {
    "country": "Spain",
-   "sensor": "N",
-   "year": 2026,
-   "kept": 19365,
-   "persistent_cell": 971,
-   "type_2": 1564,
-   "low_confidence": 1386,
-   "type_3": 12
-  },
-  {
-   "country": "Spain",
    "sensor": "J",
    "year": 2018,
    "type_2": 3945,
@@ -7543,16 +7492,6 @@
    "persistent_cell": 492,
    "low_confidence": 1811,
    "type_3": 15
-  },
-  {
-   "country": "Spain",
-   "sensor": "J",
-   "year": 2026,
-   "kept": 19816,
-   "persistent_cell": 1009,
-   "type_2": 1849,
-   "low_confidence": 1589,
-   "type_3": 26
   },
   {
    "country": "Greece",
@@ -7769,8 +7708,8 @@
    "country": "Greece",
    "sensor": "A",
    "year": 2026,
-   "kept": 548,
-   "low_confidence": 32,
+   "kept": 588,
+   "low_confidence": 35,
    "type_2": 18,
    "persistent_cell": 6,
    "type_3": 5
@@ -7994,7 +7933,7 @@
    "country": "Greece",
    "sensor": "T",
    "year": 2026,
-   "kept": 298,
+   "kept": 301,
    "type_2": 19,
    "low_confidence": 30,
    "persistent_cell": 5,
@@ -8142,16 +8081,6 @@
   },
   {
    "country": "Greece",
-   "sensor": "N",
-   "year": 2026,
-   "type_2": 327,
-   "kept": 3129,
-   "persistent_cell": 69,
-   "low_confidence": 187,
-   "type_3": 13
-  },
-  {
-   "country": "Greece",
    "sensor": "J",
    "year": 2018,
    "kept": 2311,
@@ -8229,16 +8158,6 @@
    "persistent_cell": 72,
    "type_3": 38,
    "low_confidence": 280
-  },
-  {
-   "country": "Greece",
-   "sensor": "J",
-   "year": 2026,
-   "kept": 3195,
-   "type_2": 413,
-   "type_3": 15,
-   "persistent_cell": 97,
-   "low_confidence": 225
   },
   {
    "country": "Turkey",
@@ -8464,10 +8383,10 @@
    "country": "Turkey",
    "sensor": "A",
    "year": 2026,
-   "kept": 3732,
-   "persistent_cell": 504,
+   "kept": 3926,
+   "persistent_cell": 543,
    "type_2": 322,
-   "low_confidence": 183
+   "low_confidence": 191
   },
   {
    "country": "Turkey",
@@ -8704,10 +8623,10 @@
    "country": "Turkey",
    "sensor": "T",
    "year": 2026,
-   "kept": 4211,
+   "kept": 4239,
    "type_2": 789,
-   "low_confidence": 271,
-   "persistent_cell": 791,
+   "low_confidence": 276,
+   "persistent_cell": 800,
    "type_3": 3
   },
   {
@@ -8852,16 +8771,6 @@
   },
   {
    "country": "Turkey",
-   "sensor": "N",
-   "year": 2026,
-   "type_2": 7018,
-   "type_3": 111,
-   "kept": 28801,
-   "persistent_cell": 5965,
-   "low_confidence": 3712
-  },
-  {
-   "country": "Turkey",
    "sensor": "J",
    "year": 2018,
    "kept": 21198,
@@ -8939,16 +8848,6 @@
    "persistent_cell": 5400,
    "low_confidence": 2500,
    "type_3": 279
-  },
-  {
-   "country": "Turkey",
-   "sensor": "J",
-   "year": 2026,
-   "type_2": 8513,
-   "kept": 29988,
-   "persistent_cell": 6344,
-   "type_3": 126,
-   "low_confidence": 4198
   },
   {
    "country": "Cyprus",
@@ -9272,7 +9171,8 @@
    "country": "Cyprus",
    "sensor": "T",
    "year": 2026,
-   "kept": 7
+   "kept": 12,
+   "low_confidence": 1
   },
   {
    "country": "Cyprus",
@@ -9390,14 +9290,6 @@
   },
   {
    "country": "Cyprus",
-   "sensor": "N",
-   "year": 2026,
-   "kept": 121,
-   "type_2": 58,
-   "low_confidence": 11
-  },
-  {
-   "country": "Cyprus",
    "sensor": "J",
    "year": 2018,
    "type_2": 175,
@@ -9461,14 +9353,6 @@
    "type_2": 119,
    "low_confidence": 22,
    "type_3": 2
-  },
-  {
-   "country": "Cyprus",
-   "sensor": "J",
-   "year": 2026,
-   "kept": 192,
-   "type_2": 75,
-   "low_confidence": 14
   },
   {
    "country": "Lebanon",
@@ -9659,7 +9543,7 @@
    "country": "Lebanon",
    "sensor": "A",
    "year": 2026,
-   "kept": 85,
+   "kept": 87,
    "type_2": 5,
    "persistent_cell": 5,
    "low_confidence": 1
@@ -9848,7 +9732,7 @@
    "country": "Lebanon",
    "sensor": "T",
    "year": 2026,
-   "kept": 43,
+   "kept": 47,
    "type_2": 6,
    "persistent_cell": 2,
    "low_confidence": 4
@@ -9993,16 +9877,6 @@
   },
   {
    "country": "Lebanon",
-   "sensor": "N",
-   "year": 2026,
-   "kept": 845,
-   "type_2": 270,
-   "persistent_cell": 60,
-   "type_3": 4,
-   "low_confidence": 131
-  },
-  {
-   "country": "Lebanon",
    "sensor": "J",
    "year": 2018,
    "kept": 355,
@@ -10078,15 +9952,6 @@
    "persistent_cell": 78,
    "type_3": 4,
    "low_confidence": 65
-  },
-  {
-   "country": "Lebanon",
-   "sensor": "J",
-   "year": 2026,
-   "type_2": 301,
-   "kept": 915,
-   "persistent_cell": 80,
-   "low_confidence": 127
   },
   {
    "country": "Jordan",
@@ -10252,7 +10117,7 @@
    "country": "Jordan",
    "sensor": "A",
    "year": 2026,
-   "kept": 27,
+   "kept": 30,
    "low_confidence": 1,
    "type_2": 8
   },
@@ -10416,7 +10281,7 @@
    "country": "Jordan",
    "sensor": "T",
    "year": 2026,
-   "kept": 26,
+   "kept": 29,
    "low_confidence": 2,
    "type_2": 7
   },
@@ -10550,15 +10415,6 @@
   },
   {
    "country": "Jordan",
-   "sensor": "N",
-   "year": 2026,
-   "type_2": 217,
-   "kept": 564,
-   "low_confidence": 67,
-   "persistent_cell": 22
-  },
-  {
-   "country": "Jordan",
    "sensor": "J",
    "year": 2018,
    "type_2": 160,
@@ -10631,16 +10487,6 @@
    "type_3": 1,
    "low_confidence": 65,
    "persistent_cell": 28
-  },
-  {
-   "country": "Jordan",
-   "sensor": "J",
-   "year": 2026,
-   "type_2": 269,
-   "kept": 579,
-   "persistent_cell": 35,
-   "low_confidence": 62,
-   "type_3": 2
   },
   {
    "country": "Palestine",
@@ -10828,7 +10674,7 @@
    "country": "Palestine",
    "sensor": "A",
    "year": 2026,
-   "kept": 73,
+   "kept": 75,
    "type_2": 6,
    "persistent_cell": 4,
    "low_confidence": 1
@@ -11020,9 +10866,10 @@
    "country": "Palestine",
    "sensor": "T",
    "year": 2026,
-   "kept": 40,
+   "kept": 46,
    "type_2": 2,
-   "persistent_cell": 6
+   "persistent_cell": 6,
+   "low_confidence": 1
   },
   {
    "country": "Palestine",
@@ -11148,15 +10995,6 @@
   },
   {
    "country": "Palestine",
-   "sensor": "N",
-   "year": 2026,
-   "kept": 586,
-   "low_confidence": 85,
-   "type_2": 149,
-   "persistent_cell": 66
-  },
-  {
-   "country": "Palestine",
    "sensor": "J",
    "year": 2018,
    "kept": 175,
@@ -11224,16 +11062,6 @@
    "kept": 356,
    "persistent_cell": 113,
    "low_confidence": 56
-  },
-  {
-   "country": "Palestine",
-   "sensor": "J",
-   "year": 2026,
-   "kept": 711,
-   "type_2": 168,
-   "persistent_cell": 87,
-   "low_confidence": 77,
-   "type_3": 2
   }
  ],
  "scatter": [
