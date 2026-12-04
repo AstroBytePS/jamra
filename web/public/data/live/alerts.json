@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T22:58:17+00:00",
+ "generated_utc": "2026-12-04T02:42:02+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -17,14 +17,14 @@
   {
    "area": "palestine",
    "label": "Palestine",
-   "level": "elevated",
+   "level": "high",
    "month": "2026-12",
    "from_day": 1,
    "through_day": 3,
-   "hotspots_month_to_date": 5.8,
+   "hotspots_month_to_date": 6.8,
    "usual": 0,
-   "percentile": 87.0,
-   "text": "Palestine: ELEVATED. 2026-12 days 1-3: 6 hotspots vs usual 0 (higher than 87% of past years)."
+   "percentile": 91.3,
+   "text": "Palestine: HIGH. 2026-12 days 1-3: 7 hotspots vs usual 0 (higher than 91% of past years)."
   }
  ],
  "disclaimer": "Not an emergency service. Satellite data have hours of delay."
