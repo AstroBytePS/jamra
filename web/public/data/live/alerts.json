@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T01:49:50+00:00",
+ "generated_utc": "2026-12-05T04:24:54+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -8,23 +8,23 @@
    "level": "high",
    "month": "2026-12",
    "from_day": 1,
-   "through_day": 4,
+   "through_day": 5,
    "hotspots_month_to_date": 3.9,
    "usual": 0,
    "percentile": 95.7,
-   "text": "Peloponnese (Greece): HIGH. 2026-12 days 1-4: 4 hotspots vs usual 0 (higher than 96% of past years)."
+   "text": "Peloponnese (Greece): HIGH. 2026-12 days 1-5: 4 hotspots vs usual 0 (higher than 96% of past years)."
   },
   {
    "area": "palestine",
    "label": "Palestine",
-   "level": "high",
+   "level": "elevated",
    "month": "2026-12",
    "from_day": 1,
-   "through_day": 4,
+   "through_day": 5,
    "hotspots_month_to_date": 6.8,
    "usual": 0,
-   "percentile": 91.3,
-   "text": "Palestine: HIGH. 2026-12 days 1-4: 7 hotspots vs usual 0 (higher than 91% of past years)."
+   "percentile": 87.0,
+   "text": "Palestine: ELEVATED. 2026-12 days 1-5: 7 hotspots vs usual 0 (higher than 87% of past years)."
   }
  ],
  "disclaimer": "Not an emergency service. Satellite data have hours of delay."
