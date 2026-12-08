@@ -1,30 +1,30 @@
 {
- "generated_utc": "2026-12-08T04:28:09+00:00",
+ "generated_utc": "2026-12-08T07:44:05+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
+  {
+   "area": "attica",
+   "label": "Attica (Greece)",
+   "level": "extreme",
+   "month": "2026-12",
+   "from_day": 1,
+   "through_day": 8,
+   "hotspots_month_to_date": 3.9,
+   "usual": 0,
+   "percentile": 100.0,
+   "text": "Attica (Greece): EXTREME. 2026-12 days 1-8: 4 hotspots vs usual 0 (higher than 100% of past years)."
+  },
   {
    "area": "peloponnese",
    "label": "Peloponnese (Greece)",
    "level": "high",
    "month": "2026-12",
    "from_day": 1,
-   "through_day": 7,
-   "hotspots_month_to_date": 5.8,
+   "through_day": 8,
+   "hotspots_month_to_date": 6.8,
    "usual": 0,
    "percentile": 95.7,
-   "text": "Peloponnese (Greece): HIGH. 2026-12 days 1-7: 6 hotspots vs usual 0 (higher than 96% of past years)."
-  },
-  {
-   "area": "antalya_mugla",
-   "label": "Antalya\u2013Mu\u011fla coast (T\u00fcrkiye)",
-   "level": "high",
-   "month": "2026-12",
-   "from_day": 1,
-   "through_day": 7,
-   "hotspots_month_to_date": 5.8,
-   "usual": 2,
-   "percentile": 91.3,
-   "text": "Antalya\u2013Mu\u011fla coast (T\u00fcrkiye): HIGH. 2026-12 days 1-7: 6 hotspots vs usual 2 (higher than 91% of past years)."
+   "text": "Peloponnese (Greece): HIGH. 2026-12 days 1-8: 7 hotspots vs usual 0 (higher than 96% of past years)."
   },
   {
    "area": "palestine",
@@ -32,23 +32,35 @@
    "level": "elevated",
    "month": "2026-12",
    "from_day": 1,
-   "through_day": 7,
+   "through_day": 8,
    "hotspots_month_to_date": 6.8,
    "usual": 1,
    "percentile": 87.0,
-   "text": "Palestine: ELEVATED. 2026-12 days 1-7: 7 hotspots vs usual 1 (higher than 87% of past years)."
+   "text": "Palestine: ELEVATED. 2026-12 days 1-8: 7 hotspots vs usual 1 (higher than 87% of past years)."
   },
   {
-   "area": "portugal",
-   "label": "Portugal",
+   "area": "antalya_mugla",
+   "label": "Antalya\u2013Mu\u011fla coast (T\u00fcrkiye)",
    "level": "elevated",
    "month": "2026-12",
    "from_day": 1,
-   "through_day": 7,
-   "hotspots_month_to_date": 17.5,
-   "usual": 5,
+   "through_day": 8,
+   "hotspots_month_to_date": 5.8,
+   "usual": 2,
+   "percentile": 87.0,
+   "text": "Antalya\u2013Mu\u011fla coast (T\u00fcrkiye): ELEVATED. 2026-12 days 1-8: 6 hotspots vs usual 2 (higher than 87% of past years)."
+  },
+  {
+   "area": "evia",
+   "label": "Evia (Greece)",
+   "level": "elevated",
+   "month": "2026-12",
+   "from_day": 1,
+   "through_day": 8,
+   "hotspots_month_to_date": 3.9,
+   "usual": 0,
    "percentile": 82.6,
-   "text": "Portugal: ELEVATED. 2026-12 days 1-7: 18 hotspots vs usual 5 (higher than 83% of past years)."
+   "text": "Evia (Greece): ELEVATED. 2026-12 days 1-8: 4 hotspots vs usual 0 (higher than 83% of past years)."
   }
  ],
  "disclaimer": "Not an emergency service. Satellite data have hours of delay."
