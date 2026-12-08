@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T01:41:47+00:00",
+ "generated_utc": "2026-12-08T04:28:09+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -9,10 +9,22 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 7,
-   "hotspots_month_to_date": 4.9,
+   "hotspots_month_to_date": 5.8,
    "usual": 0,
    "percentile": 95.7,
-   "text": "Peloponnese (Greece): HIGH. 2026-12 days 1-7: 5 hotspots vs usual 0 (higher than 96% of past years)."
+   "text": "Peloponnese (Greece): HIGH. 2026-12 days 1-7: 6 hotspots vs usual 0 (higher than 96% of past years)."
+  },
+  {
+   "area": "antalya_mugla",
+   "label": "Antalya\u2013Mu\u011fla coast (T\u00fcrkiye)",
+   "level": "high",
+   "month": "2026-12",
+   "from_day": 1,
+   "through_day": 7,
+   "hotspots_month_to_date": 5.8,
+   "usual": 2,
+   "percentile": 91.3,
+   "text": "Antalya\u2013Mu\u011fla coast (T\u00fcrkiye): HIGH. 2026-12 days 1-7: 6 hotspots vs usual 2 (higher than 91% of past years)."
   },
   {
    "area": "palestine",
