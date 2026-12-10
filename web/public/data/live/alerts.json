@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T14:13:13+00:00",
+ "generated_utc": "2026-12-10T16:55:32+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -75,6 +75,18 @@
    "text": "Evros / Dadia (Greece): HIGH. 2026-12 days 1-10: 5 hotspots vs usual 0 (higher than 91% of past years)."
   },
   {
+   "area": "portugal",
+   "label": "Portugal",
+   "level": "elevated",
+   "month": "2026-12",
+   "from_day": 1,
+   "through_day": 10,
+   "hotspots_month_to_date": 40.8,
+   "usual": 11,
+   "percentile": 87.0,
+   "text": "Portugal: ELEVATED. 2026-12 days 1-10: 41 hotspots vs usual 11 (higher than 87% of past years)."
+  },
+  {
    "area": "evia",
    "label": "Evia (Greece)",
    "level": "elevated",
@@ -87,28 +99,16 @@
    "text": "Evia (Greece): ELEVATED. 2026-12 days 1-10: 6 hotspots vs usual 0 (higher than 87% of past years)."
   },
   {
-   "area": "portugal",
-   "label": "Portugal",
-   "level": "elevated",
-   "month": "2026-12",
-   "from_day": 1,
-   "through_day": 10,
-   "hotspots_month_to_date": 34.0,
-   "usual": 11,
-   "percentile": 82.6,
-   "text": "Portugal: ELEVATED. 2026-12 days 1-10: 34 hotspots vs usual 11 (higher than 83% of past years)."
-  },
-  {
    "area": "greece",
    "label": "Greece",
    "level": "elevated",
    "month": "2026-12",
    "from_day": 1,
    "through_day": 10,
-   "hotspots_month_to_date": 70.0,
+   "hotspots_month_to_date": 71.0,
    "usual": 20.5,
    "percentile": 82.6,
-   "text": "Greece: ELEVATED. 2026-12 days 1-10: 70 hotspots vs usual 20 (higher than 83% of past years)."
+   "text": "Greece: ELEVATED. 2026-12 days 1-10: 71 hotspots vs usual 20 (higher than 83% of past years)."
   },
   {
    "area": "cyprus",
