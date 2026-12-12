@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T13:43:30+00:00",
+ "generated_utc": "2026-12-12T16:28:20+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -81,10 +81,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 12,
-   "hotspots_month_to_date": 62.2,
+   "hotspots_month_to_date": 67.1,
    "usual": 12.6,
    "percentile": 87.0,
-   "text": "Portugal: ELEVATED. 2026-12 days 1-12: 62 hotspots vs usual 13 (higher than 87% of past years)."
+   "text": "Portugal: ELEVATED. 2026-12 days 1-12: 67 hotspots vs usual 13 (higher than 87% of past years)."
   },
   {
    "area": "evia",
