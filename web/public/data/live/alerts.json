@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T13:47:52+00:00",
+ "generated_utc": "2026-12-13T16:25:10+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -109,6 +109,18 @@
    "usual": 2,
    "percentile": 82.6,
    "text": "Cyprus: ELEVATED. 2026-12 days 1-13: 7 hotspots vs usual 2 (higher than 83% of past years)."
+  },
+  {
+   "area": "spain",
+   "label": "Spain",
+   "level": "elevated",
+   "month": "2026-12",
+   "from_day": 1,
+   "through_day": 13,
+   "hotspots_month_to_date": 130.2,
+   "usual": 63,
+   "percentile": 78.3,
+   "text": "Spain: ELEVATED. 2026-12 days 1-13: 130 hotspots vs usual 63 (higher than 78% of past years)."
   },
   {
    "area": "greece",
