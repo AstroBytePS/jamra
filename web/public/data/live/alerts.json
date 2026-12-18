@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T12:57:58+00:00",
+ "generated_utc": "2026-12-18T19:49:45+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -105,10 +105,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 18,
-   "hotspots_month_to_date": 103.0,
+   "hotspots_month_to_date": 104.0,
    "usual": 34.2,
    "percentile": 87.0,
-   "text": "Greece: ELEVATED. 2026-12 days 1-18: 103 hotspots vs usual 34 (higher than 87% of past years)."
+   "text": "Greece: ELEVATED. 2026-12 days 1-18: 104 hotspots vs usual 34 (higher than 87% of past years)."
   },
   {
    "area": "jordan",
