@@ -1,8 +1,8 @@
 {
- "last_attempt_utc": "2026-12-18T19:49:45+00:00",
+ "last_attempt_utc": "2026-12-19T00:38:59+00:00",
  "ok": true,
- "last_success_utc": "2026-12-18T19:49:45+00:00",
+ "last_success_utc": "2026-12-19T00:38:59+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
- "message": "3448 rows received, 21 new; 325 hotspots in the last 7 days",
+ "message": "3474 rows received, 26 new; 325 hotspots in the last 7 days",
  "through_date": "2026-12-18"
 }
