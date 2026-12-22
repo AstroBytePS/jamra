@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T10:26:46+00:00",
+ "generated_utc": "2026-12-22T19:26:04+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -129,10 +129,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 22,
-   "hotspots_month_to_date": 107.9,
+   "hotspots_month_to_date": 109.8,
    "usual": 23,
    "percentile": 82.6,
-   "text": "Portugal: ELEVATED. 2026-12 days 1-22: 108 hotspots vs usual 23 (higher than 83% of past years)."
+   "text": "Portugal: ELEVATED. 2026-12 days 1-22: 110 hotspots vs usual 23 (higher than 83% of past years)."
   }
  ],
  "disclaimer": "Not an emergency service. Satellite data have hours of delay."
