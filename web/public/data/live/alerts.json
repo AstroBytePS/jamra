@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T21:08:55+00:00",
+ "generated_utc": "2026-12-22T02:43:33+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -21,10 +21,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 21,
-   "hotspots_month_to_date": 21.4,
+   "hotspots_month_to_date": 22.4,
    "usual": 3,
    "percentile": 91.3,
-   "text": "Palestine: HIGH. 2026-12 days 1-21: 21 hotspots vs usual 3 (higher than 91% of past years)."
+   "text": "Palestine: HIGH. 2026-12 days 1-21: 22 hotspots vs usual 3 (higher than 91% of past years)."
   },
   {
    "area": "peloponnese",
@@ -93,10 +93,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 21,
-   "hotspots_month_to_date": 25.3,
+   "hotspots_month_to_date": 27.2,
    "usual": 10,
    "percentile": 87.0,
-   "text": "Jordan: ELEVATED. 2026-12 days 1-21: 25 hotspots vs usual 10 (higher than 87% of past years)."
+   "text": "Jordan: ELEVATED. 2026-12 days 1-21: 27 hotspots vs usual 10 (higher than 87% of past years)."
   },
   {
    "area": "evia",
