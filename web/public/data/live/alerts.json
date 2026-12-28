@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T11:48:08+00:00",
+ "generated_utc": "2026-12-28T22:39:00+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -33,10 +33,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 28,
-   "hotspots_month_to_date": 36.9,
+   "hotspots_month_to_date": 38.9,
    "usual": 13,
    "percentile": 95.7,
-   "text": "Jordan: HIGH. 2026-12 days 1-28: 37 hotspots vs usual 13 (higher than 96% of past years)."
+   "text": "Jordan: HIGH. 2026-12 days 1-28: 39 hotspots vs usual 13 (higher than 96% of past years)."
   },
   {
    "area": "palestine",
@@ -57,10 +57,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 28,
-   "hotspots_month_to_date": 160.4,
+   "hotspots_month_to_date": 165.2,
    "usual": 56.7,
    "percentile": 91.3,
-   "text": "Portugal: HIGH. 2026-12 days 1-28: 160 hotspots vs usual 57 (higher than 91% of past years)."
+   "text": "Portugal: HIGH. 2026-12 days 1-28: 165 hotspots vs usual 57 (higher than 91% of past years)."
   },
   {
    "area": "evros",
@@ -69,10 +69,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 28,
-   "hotspots_month_to_date": 6.8,
+   "hotspots_month_to_date": 7.8,
    "usual": 0,
    "percentile": 91.3,
-   "text": "Evros / Dadia (Greece): HIGH. 2026-12 days 1-28: 7 hotspots vs usual 0 (higher than 91% of past years)."
+   "text": "Evros / Dadia (Greece): HIGH. 2026-12 days 1-28: 8 hotspots vs usual 0 (higher than 91% of past years)."
   },
   {
    "area": "central_portugal",
