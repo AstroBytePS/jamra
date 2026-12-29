@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T07:21:07+00:00",
+ "generated_utc": "2026-12-29T17:22:57+00:00",
  "source": "NASA FIRMS API (VIIRS_NOAA20_NRT)",
  "alerts": [
   {
@@ -21,10 +21,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 29,
-   "hotspots_month_to_date": 1248.0,
+   "hotspots_month_to_date": 1249.0,
    "usual": 419.8,
    "percentile": 95.7,
-   "text": "T\u00fcrkiye: HIGH. 2026-12 days 1-29: 1248 hotspots vs usual 420 (higher than 96% of past years)."
+   "text": "T\u00fcrkiye: HIGH. 2026-12 days 1-29: 1249 hotspots vs usual 420 (higher than 96% of past years)."
   },
   {
    "area": "palestine",
@@ -57,10 +57,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 29,
-   "hotspots_month_to_date": 13.6,
+   "hotspots_month_to_date": 14.6,
    "usual": 3,
    "percentile": 91.3,
-   "text": "Peloponnese (Greece): HIGH. 2026-12 days 1-29: 14 hotspots vs usual 3 (higher than 91% of past years)."
+   "text": "Peloponnese (Greece): HIGH. 2026-12 days 1-29: 15 hotspots vs usual 3 (higher than 91% of past years)."
   },
   {
    "area": "evros",
@@ -105,10 +105,10 @@
    "month": "2026-12",
    "from_day": 1,
    "through_day": 29,
-   "hotspots_month_to_date": 175.9,
+   "hotspots_month_to_date": 177.9,
    "usual": 56.7,
    "percentile": 87.0,
-   "text": "Portugal: ELEVATED. 2026-12 days 1-29: 176 hotspots vs usual 57 (higher than 87% of past years)."
+   "text": "Portugal: ELEVATED. 2026-12 days 1-29: 178 hotspots vs usual 57 (higher than 87% of past years)."
   },
   {
    "area": "cyprus",
