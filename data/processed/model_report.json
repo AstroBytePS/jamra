@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-02T06:04:29+00:00",
- "data_through": "2026-11-30",
+ "generated_utc": "2027-01-02T04:29:36+00:00",
+ "data_through": "2025-12-31",
  "sensors": {
   "A": "MODIS Aqua",
   "T": "MODIS Terra",
@@ -6348,15 +6348,6 @@
   },
   {
    "country": "Portugal",
-   "sensor": "A",
-   "year": 2026,
-   "kept": 959,
-   "type_2": 9,
-   "low_confidence": 46,
-   "persistent_cell": 17
-  },
-  {
-   "country": "Portugal",
    "sensor": "T",
    "year": 2003,
    "kept": 2714,
@@ -6558,15 +6549,6 @@
    "low_confidence": 119,
    "persistent_cell": 8,
    "type_2": 4
-  },
-  {
-   "country": "Portugal",
-   "sensor": "T",
-   "year": 2026,
-   "kept": 903,
-   "low_confidence": 38,
-   "persistent_cell": 19,
-   "type_2": 2
   },
   {
    "country": "Portugal",
@@ -7018,15 +7000,6 @@
   },
   {
    "country": "Spain",
-   "sensor": "A",
-   "year": 2026,
-   "type_2": 97,
-   "kept": 2993,
-   "low_confidence": 142,
-   "persistent_cell": 51
-  },
-  {
-   "country": "Spain",
    "sensor": "T",
    "year": 2003,
    "kept": 3885,
@@ -7259,15 +7232,6 @@
    "persistent_cell": 14,
    "low_confidence": 204,
    "type_3": 7
-  },
-  {
-   "country": "Spain",
-   "sensor": "T",
-   "year": 2026,
-   "kept": 2962,
-   "type_2": 118,
-   "low_confidence": 153,
-   "persistent_cell": 60
   },
   {
    "country": "Spain",
@@ -7706,16 +7670,6 @@
   },
   {
    "country": "Greece",
-   "sensor": "A",
-   "year": 2026,
-   "kept": 588,
-   "low_confidence": 35,
-   "type_2": 18,
-   "persistent_cell": 6,
-   "type_3": 5
-  },
-  {
-   "country": "Greece",
    "sensor": "T",
    "year": 2003,
    "kept": 727,
@@ -7928,16 +7882,6 @@
    "low_confidence": 21,
    "persistent_cell": 1,
    "type_3": 9
-  },
-  {
-   "country": "Greece",
-   "sensor": "T",
-   "year": 2026,
-   "kept": 301,
-   "type_2": 19,
-   "low_confidence": 30,
-   "persistent_cell": 5,
-   "type_3": 7
   },
   {
    "country": "Greece",
@@ -8381,15 +8325,6 @@
   },
   {
    "country": "Turkey",
-   "sensor": "A",
-   "year": 2026,
-   "kept": 3926,
-   "persistent_cell": 543,
-   "type_2": 322,
-   "low_confidence": 191
-  },
-  {
-   "country": "Turkey",
    "sensor": "T",
    "year": 2003,
    "kept": 3854,
@@ -8618,16 +8553,6 @@
    "persistent_cell": 621,
    "type_2": 588,
    "type_3": 12
-  },
-  {
-   "country": "Turkey",
-   "sensor": "T",
-   "year": 2026,
-   "kept": 4239,
-   "type_2": 789,
-   "low_confidence": 276,
-   "persistent_cell": 800,
-   "type_3": 3
   },
   {
    "country": "Turkey",
@@ -9008,12 +8933,6 @@
   },
   {
    "country": "Cyprus",
-   "sensor": "A",
-   "year": 2026,
-   "kept": 13
-  },
-  {
-   "country": "Cyprus",
    "sensor": "T",
    "year": 2003,
    "kept": 52,
@@ -9166,13 +9085,6 @@
    "year": 2025,
    "kept": 55,
    "low_confidence": 3
-  },
-  {
-   "country": "Cyprus",
-   "sensor": "T",
-   "year": 2026,
-   "kept": 12,
-   "low_confidence": 1
   },
   {
    "country": "Cyprus",
@@ -9541,15 +9453,6 @@
   },
   {
    "country": "Lebanon",
-   "sensor": "A",
-   "year": 2026,
-   "kept": 87,
-   "type_2": 5,
-   "persistent_cell": 5,
-   "low_confidence": 1
-  },
-  {
-   "country": "Lebanon",
    "sensor": "T",
    "year": 2003,
    "kept": 19,
@@ -9727,15 +9630,6 @@
    "kept": 38,
    "persistent_cell": 5,
    "type_2": 2
-  },
-  {
-   "country": "Lebanon",
-   "sensor": "T",
-   "year": 2026,
-   "kept": 47,
-   "type_2": 6,
-   "persistent_cell": 2,
-   "low_confidence": 4
   },
   {
    "country": "Lebanon",
@@ -10115,14 +10009,6 @@
   },
   {
    "country": "Jordan",
-   "sensor": "A",
-   "year": 2026,
-   "kept": 30,
-   "low_confidence": 1,
-   "type_2": 8
-  },
-  {
-   "country": "Jordan",
    "sensor": "T",
    "year": 2003,
    "kept": 9
@@ -10276,14 +10162,6 @@
    "year": 2025,
    "kept": 23,
    "type_2": 6
-  },
-  {
-   "country": "Jordan",
-   "sensor": "T",
-   "year": 2026,
-   "kept": 29,
-   "low_confidence": 2,
-   "type_2": 7
   },
   {
    "country": "Jordan",
@@ -10672,15 +10550,6 @@
   },
   {
    "country": "Palestine",
-   "sensor": "A",
-   "year": 2026,
-   "kept": 75,
-   "type_2": 6,
-   "persistent_cell": 4,
-   "low_confidence": 1
-  },
-  {
-   "country": "Palestine",
    "sensor": "T",
    "year": 2003,
    "kept": 18,
@@ -10861,15 +10730,6 @@
    "type_2": 3,
    "low_confidence": 1,
    "persistent_cell": 1
-  },
-  {
-   "country": "Palestine",
-   "sensor": "T",
-   "year": 2026,
-   "kept": 46,
-   "type_2": 2,
-   "persistent_cell": 6,
-   "low_confidence": 1
   },
   {
    "country": "Palestine",
